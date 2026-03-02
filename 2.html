@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tarjeta de Perfil</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        padding: 50px;
+    }
+    .card {
+        display: flex;
+        width: 650px;
+        background-color: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        overflow: hidden;
+    }
+    .card-info {
+        background-color: #000;
+        color: #fff;
+        padding: 40px;
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .card-info h2 {
+        margin: 0 0 15px 0;
+        font-size: 28px;
+        font-weight: normal;
+    }
+    .card-info p {
+        margin: 0 0 30px 0;
+        line-height: 1.5;
+        font-size: 15px;
+    }
+    .buttons {
+        display: flex;
+        gap: 15px;
+    }
+    .btn {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+    }
+    .btn-primary {
+        background-color: #5c52b3;
+        color: white;
+    }
+    .btn-secondary {
+        background-color: white;
+        color: #1a1aff;
+    }
+    .card-image {
+        flex: 1;
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+    .card-image img {
+        width: 150px;
+        content: url('https://api.dicebear.com/7.x/avataaars/svg?seed=Gilda&style=circle'); 
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="card-info">
+        <h2>Gilda Badillo Esparza</h2>
+        <p>Jefa de sección <strong>EDISOL</strong>, empresa de Desarrollo e Instalación de plantas fotosolares del sur</p>
+        <div class="buttons">
+            <button class="btn btn-primary">Más info</button>
+            <button class="btn btn-secondary">Contactar</button>
+        </div>
+    </div>
+    <div class="card-image">
+        <img src="" alt="Avatar de Gilda">
+    </div>
+</div>
+
+</body>
+</html>

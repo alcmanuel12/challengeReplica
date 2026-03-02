@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Estructura de Página</title>
+<style>
+    body, html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+    }
+    header {
+        background-color: #d98200;
+        color: black;
+        text-align: center;
+        padding: 15px 0;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    .container {
+        display: flex;
+        flex: 1;
+    }
+    .sidebar {
+        background-color: #595b5c;
+        color: white;
+        width: 25%;
+        padding: 20px;
+        text-align: center;
+        font-size: 14px;
+    }
+    .main-content {
+        background-color: #ffffff;
+        color: black;
+        width: 50%;
+        padding: 20px;
+        text-align: center;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    Titulo de la página
+</header>
+
+<div class="container">
+    <aside class="sidebar">
+        Lateral izquierdo
+    </aside>
+    
+    <main class="main-content">
+        Zona central
+    </main>
+    
+    <aside class="sidebar">
+        Lateral derecho
+    </aside>
+</div>
+
+</body>
+</html>
